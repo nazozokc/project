@@ -1,20 +1,12 @@
 #include <stdio.h>
 
 int main(void) {
-  int x, mt, shoji;
+  int seisuu[6], i;
+  double jisuu[6];
 
-  printf("最初の所持金を入力＞＞");
-  scanf("%d", &x);
-
-  mt = 0;
-  shoji = x;
-
-  while (shoji < 20000) {
-    mt += 1;
-    shoji += 3000 - (int)((shoji + 3000) * 0.05);
+  for (i = 0; i < 3; i++) {
+    printf("seisuu[%d]への入力＞＞", i);
+    scanf("%d", % seisuu[i]);
   }
-
-  printf("最初の所助金が%d円の場合は\n", x);
-  printf("%dヶ月後に%d円です\n", mt, shoji);
   return 0;
 }
