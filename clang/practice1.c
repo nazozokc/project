@@ -6,7 +6,7 @@ int main(void) {
 
   for (i = 0; i < 3; i++) {
     printf("seisuu[%d]への入力＞＞", i);
-    scanf("%d", % seisuu[i]);
+    scanf("%d", &seisuu[i]);
   }
   return 0;
 }
