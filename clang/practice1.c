@@ -26,10 +26,12 @@ int main(void) {
   jissuu[4] = jissuu[0] - (jissuu[1] + jissuu[2]);
   jissuu[5] = jissuu[0] * jissuu[1] * jissuu[2];
 
-  printf("%lf + %lf + %lf = %lf\n", jissuu[0], jissuu[1], jissuu[2], jissuu[3]);
-  printf("%lf - (%lf + %lf) = %lf\n", jissuu[0], jissuu[1], jissuu[2],
+  printf("%lf + %lf + %lf = %.1lf\n", jissuu[0], jissuu[1], jissuu[2],
          jissuu[3]);
-  printf("%lf * %lf * %lf = %lf\n", jissuu[0], jissuu[1], jissuu[2], jissuu[3]);
+  printf("%lf - (%lf + %lf) = %.1lf\n", jissuu[0], jissuu[1], jissuu[2],
+         jissuu[4]);
+  printf("%lf * %lf * %lf = %.1lf\n", jissuu[0], jissuu[1], jissuu[2],
+         jissuu[5]);
 
   return 0;
 }
